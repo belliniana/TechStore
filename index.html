@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechStore</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>TechStore</h1>
+
+        <div class="cart-icon">
+
+            🛒
+
+            <span id="cartCount">
+                0
+            </span>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section id="products">
+
+        </section>
+
+        <aside class="cart">
+
+            <h2>
+                Carrinho
+            </h2>
+
+            <div id="cartItems">
+
+            </div>
+
+            <div class="coupon">
+
+                <input type="text" id="couponInput" placeholder="Cupom">
+
+                <button id="applyCoupon">
+
+                    Aplicar
+
+                </button>
+
+            </div>
+
+            <div class="summary">
+
+                <p>
+                    Subtotal:
+                    <span id="subtotal">
+                        R$ 0,00
+                    </span>
+                </p>
+
+                <p>
+                    Frete:
+                    <span id="shipping">
+                        R$ 0,00
+                    </span>
+                </p>
+
+                <p>
+                    Desconto:
+                    <span id="discount">
+                        R$ 0,00
+                    </span>
+                </p>
+
+                <h3>
+                    Total:
+                    <span id="total">
+                        R$ 0,00
+                    </span>
+                </h3>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
